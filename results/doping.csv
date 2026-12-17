@@ -1,0 +1,4 @@
+case,Wp,Wn,p_doping,n_doping,I_plus1V_uA_per_um
+A,1,5,1e16,1e16,12.55568
+B,1,5,1e18,1e20,371.47008
+C,1,5,1e20,1e16,46.58019

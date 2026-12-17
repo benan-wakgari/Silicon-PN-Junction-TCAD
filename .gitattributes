@@ -1,0 +1,5 @@
+# Sentaurus Structure Editor scripts
+sde_dvs.cmd linguist-language=Scheme
+
+# Exclude Sentaurus Device command files from language statistics
+sdevice_des.cmd -linguist-detectable

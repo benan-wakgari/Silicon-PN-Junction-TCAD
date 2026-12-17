@@ -1,0 +1,16 @@
+# Sentaurus TCAD simulation outputs
+*.tdr
+*.plt
+*.log
+*.out
+*.sta
+*.sav
+*.err
+*.bak
+
+# Temporary files
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
